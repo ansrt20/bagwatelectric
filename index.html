@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>B’agwat Electric — SST-4Q</title>
-<meta name="description" content="B’agwat Electric SST-4Q: a four-quadrant solid-state transformer and patent-pending soft-switching converter for industry, solar plus storage and data centers.">
+<meta name="description" content="B’agwat Electric: four-quadrant solid-state transformers, the EM-Phase SST module for AI data centers, and solar plus storage power conversion.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js')</script>
@@ -228,7 +228,7 @@ html{scroll-padding-top:70px}.scroll{overflow-x:auto}
 <div class="sol">
 <a class="solc rv" href="#product"><h3>Test and industry</h3><p>Motor, cable, inverter and transformer testing with one source that drives, loads and regenerates.</p><span>Explore the SST-4Q ›</span></a>
 <a class="solc rv" href="#solar"><h3>Solar plants and storage</h3><p>Panel power straight to the grid, without central inverters, combiner boxes or heavy step-up transformers.</p><span>See how ›</span></a>
-<a class="solc rv" href="#data-centers"><h3>Data centers</h3><p>Why solid-state conversion is becoming the backbone of AI power, and where our platform is heading.</p><span>Learn more ›</span></a>
+<a class="solc rv" href="#data-centers"><h3>Data centers</h3><p>The EM-Phase SST module: distributed, modular power for AI data centers, scaling from 1.4 MVA to gigawatts.</p><span>Learn more ›</span></a>
 <a class="solc rv" href="#future"><h3>The grid ahead</h3><p>What solid-state transformers mean for the transformer industry, the grid and the way the world uses power.</p><span>See the future ›</span></a>
 </div></div></section>
 
@@ -476,7 +476,7 @@ th{font-size:14px;color:var(--mute);font-weight:600}td:first-child{font-weight:6
 <section class="dch">
 <div class="eyebrow">Data centers</div>
 <h1 class="grad">Power for the AI age.</h1>
-<p class="sub">AI racks are heading from tens of kilowatts toward a megawatt each. The power chain that feeds them is being redesigned around solid-state transformers.</p>
+<p class="sub">AI racks are heading from tens of kilowatts toward a megawatt each. The power chain that feeds them is being redesigned around solid-state transformers, and our EM-Phase SST module is built for it.</p><p style="margin-top:22px"><a class="pill" href="#em-phase" onclick="document.getElementById('em-phase').scrollIntoView({behavior:'smooth'});return false">Meet EM-Phase</a></p>
 </section>
 
 <section class="band dark" style="padding-top:20px"><div class="wrap">
@@ -521,16 +521,132 @@ th{font-size:14px;color:var(--mute);font-weight:600}td:first-child{font-weight:6
 </div>
 </div></section>
 
-<section class="band"><div class="wrap">
-<h2 class="rv">Our path to the data center.</h2>
-<p class="sub rv" style="margin-left:0">The same patent-pending soft-switching converter inside the SST-4Q is the foundation for larger systems.</p>
-<div class="road">
-<div class="rv"><span class="tag">Available now</span><h3>SST-4Q, 5–10 kVA</h3><p style="color:var(--mute);margin-top:8px">220 V single-phase input, 10–1,000 V AC output, four-quadrant. For test, industry and labs, and the proving ground for our converter.</p></div>
-<div class="rv"><span class="tag next">Roadmap</span><h3>Higher power and DC output</h3><p style="color:var(--mute);margin-top:8px">Scaling the converter to higher power and medium-voltage input, with a DC output option for data-center and storage buses. In development; not yet a product.</p></div>
+<style>
+.emh{background:#000;color:#F5F5F7;padding:clamp(70px,9vw,130px) max(5vw,18px)}
+.emh h2{font-size:clamp(40px,6vw,72px);letter-spacing:-.035em}
+.emf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px}
+.emf div{background:#1D1D1F;border-radius:22px;padding:26px}
+.emf b{display:block;font-size:19px;color:#fff}.emf p{color:#A1A1A6;margin-top:6px;font-size:16px}
+.emf .k{font-size:clamp(26px,3vw,34px);font-weight:700;letter-spacing:-.02em;color:var(--cu2);margin-bottom:6px}
+.ints{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.ints span{border:1px solid #3A3A3C;border-radius:99px;padding:8px 16px;font-size:14px;color:#D2D2D7}
+.scale{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+.scale div{background:#fff;border-radius:22px;padding:26px;position:relative;overflow:hidden}
+.scale b{display:block;font-size:clamp(30px,3.6vw,44px);letter-spacing:-.03em;line-height:1}
+.scale p{color:var(--mute);margin-top:8px;font-size:15px}
+.scale i{position:absolute;left:0;bottom:0;height:5px;background:linear-gradient(90deg,var(--cy),var(--cu))}
+.path{display:flex;align-items:center;gap:0;margin-top:34px}
+.path .ck{background:#fff;color:var(--ink);border:1px solid var(--line);font-weight:700;font-size:18px;padding:16px 20px}
+.path .ck.end{background:var(--ink);color:#fff}
+.phases{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:44px;counter-reset:ph}
+.phases div{border-top:3px solid var(--line);padding-top:16px}
+.phases div:first-child{border-color:var(--cu)}
+.phases small{display:block;color:var(--cu);font-weight:600;font-size:13px}
+.phases b{display:block;font-size:19px;margin:4px 0 8px}
+.phases ul{margin:0;padding-left:18px;color:var(--mute);font-size:15px;display:grid;gap:4px}
+.spec2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:40px}
+.spec2 table{margin-top:10px}.spec2 td:first-child{color:var(--mute);font-weight:500}.spec2 td:last-child{text-align:right}
+.partner{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.partner a{display:block;background:#1D1D1F;border-radius:22px;padding:26px;color:#F5F5F7;transition:transform .4s,background .4s}
+.partner a:hover{transform:translateY(-4px);background:#242427}.partner p{color:#A1A1A6;margin-top:6px;font-size:15px}
+@media(max-width:900px){.emf,.partner{grid-template-columns:1fr}.scale,.phases{grid-template-columns:repeat(2,minmax(0,1fr))}.spec2{grid-template-columns:1fr}.path{flex-direction:column;align-items:stretch}.path .cn{flex:none;width:3px;height:20px;margin:0 auto;background:repeating-linear-gradient(180deg,var(--cy) 0 8px,transparent 8px 16px);background-size:3px 16px;animation:mv2 .7s linear infinite}}
+@media(max-width:480px){.scale,.phases{grid-template-columns:1fr}}
+</style>
+<section class="emh" id="em-phase"><div class="wrap">
+<div class="eyebrow rv" style="text-align:left">For AI data centers</div>
+<h2 class="rv" style="margin-top:10px">EM-Phase SST module.</h2>
+<p class="lead2 rv" style="font-size:clamp(19px,2.1vw,24px);color:#C7C7CC;max-width:860px;margin-top:20px;line-height:1.5">Our solid-state transformer for distributed data-center power. It behaves like a real transformer, rugged and isolated, but it is electronically controlled with programmable protection. Hundreds of modules work in parallel to replace the giant central transformer and UPS.</p>
+<div class="emf">
+<div class="rv"><div class="k">22 kV</div><b>Medium-voltage isolation</b><p>22 kV input with modular step-down and full galvanic isolation.</p></div>
+<div class="rv"><div class="k">HF link</div><b>High-frequency AC link</b><p>High-frequency internal conversion for compact magnetics.</p></div>
+<div class="rv"><div class="k">480 VAC</div><b>Clean 3-phase output</b><p>A regulated sine wave, three-phase and ready for rectifiers.</p></div>
+<div class="rv"><div class="k">⇄</div><b>Bidirectional</b><p>Supports grid feedback, renewable integration and energy storage.</p></div>
+<div class="rv"><div class="k">4 kVA</div><b>Per module</b><p>Hundreds of modules run in parallel for megawatt-scale systems.</p></div>
+<div class="rv"><div class="k">200% / 300%</div><b>Overload rated</b><p>200% planned overload and 300% short surge: transformer-grade ruggedness.</p></div>
 </div>
-<p class="rv" style="margin-top:30px"><a class="pill" href="#contact">Talk to our engineers</a></p>
+
+<div class="chbox rv" style="margin-top:40px">
+<h3>Distributed power architecture <span>1.4 MVA baseline system</span></h3>
+<div class="chain">
+<div class="ck">22 kV MV utility<small>grid input</small></div><div class="cn"></div>
+<div class="ck sst">349 × EM-Phase SST modules<small style="color:#C98A52">1.4 MVA layer</small></div><div class="cn"></div>
+<div class="ck">480 VAC bus<small>distribution</small></div><div class="cn"></div>
+<div class="ck">Rectifier + UPS<small>800 VDC bus</small></div><div class="cn"></div>
+<div class="ck">GPU / CPU rack<small>point of load</small></div>
+</div>
+<div class="ints"><span>Battery / energy storage</span><span>Solar / renewables</span><span>Generator interface</span><span>HVDC backbone</span><span>DC microgrid</span></div>
+</div>
+<div class="emf" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+<div class="rv"><div class="k">1,250 A</div><p>at 1 MW on an 800 VDC bus</p></div>
+<div class="rv"><div class="k">N+1 / N+N</div><p>redundancy modes, no single point of failure</p></div>
+<div class="rv"><div class="k">Hot-swap</div><p>module replacement while the system runs</p></div>
+<div class="rv"><div class="k">&lt; 1 ms</div><p>per-module fault isolation</p></div>
+</div>
+</div></section>
+
+<section class="band grey"><div class="wrap">
+<h2 class="rv">Modular by design. Start small, scale to gigawatts.</h2>
+<div class="scale">
+<div class="rv"><b>4 kVA</b><p>349 modules per 1.4 MVA · edge and small data centers</p><i style="width:25%"></i></div>
+<div class="rv"><b>25 kVA</b><p>56 modules per 1.4 MVA · mid-scale data centers</p><i style="width:50%"></i></div>
+<div class="rv"><b>50 kVA</b><p>28 modules per 1.4 MVA · large data centers</p><i style="width:75%"></i></div>
+<div class="rv"><b>100 kVA</b><p>14 modules per 1.4 MVA · hyperscale</p><i style="width:100%"></i></div>
+</div>
+<div class="path rv"><div class="ck">1.4 MVA</div><div class="cn"></div><div class="ck">10 MVA</div><div class="cn"></div><div class="ck">100 MVA</div><div class="cn"></div><div class="ck end">1 GW+</div></div>
+<p class="note" style="text-align:left">Markets: AI and HPC data centers · military and naval power · industrial and manufacturing · aerospace ground power · renewable microgrids.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2 class="rv">Legacy systems can't scale to AI.</h2>
+<p class="sub rv" style="margin-left:0">AI data centers need 100 MW to 1 GW. One giant transformer or UPS can take down an entire facility.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Feature</th><th>Legacy system</th><th>B’agwat EM-Phase</th></tr></thead>
+<tbody>
+<tr><td>Architecture</td><td>Centralized transformer + UPS</td><td>Distributed SST modules</td></tr>
+<tr><td>Scalability</td><td>Costly, disruptive additions</td><td>Add modules incrementally</td></tr>
+<tr><td>Redundancy</td><td>Single point of failure</td><td>N+1, N+N, mesh</td></tr>
+<tr><td>Overload</td><td>Limited by UPS rating</td><td>200% sustained, 300% surge</td></tr>
+<tr><td>Fault recovery</td><td>Manual, slow</td><td>Automatic hot-swap</td></tr>
+<tr><td>Power quality</td><td>Passive, fixed; harmonic pollution</td><td>Active, programmable</td></tr>
+<tr><td>Footprint</td><td>Dedicated transformer room</td><td>Distributed, rack-integrated</td></tr>
+<tr><td>Bidirectional flow</td><td>Not supported</td><td>Native capability</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band grey"><div class="wrap">
+<h2 class="rv">Technical specifications.</h2>
+<p class="sub rv" style="margin-left:0">Design targets during development.</p>
+<div class="spec2">
+<div class="rv"><h3>EM-Phase SST module</h3><table><tbody>
+<tr><td>Input voltage</td><td>22 kV AC (MV)</td></tr><tr><td>Output voltage</td><td>480 VAC 3-phase</td></tr><tr><td>Module rating</td><td>4 kVA (scalable to 100 kVA)</td></tr><tr><td>Isolation</td><td>Full galvanic, HF AC link</td></tr><tr><td>Overload</td><td>200% sustained / 300% surge</td></tr><tr><td>Frequency</td><td>400 Hz operation capable</td></tr><tr><td>Protection</td><td>Programmable, electronic</td></tr><tr><td>Redundancy</td><td>Hot-swap capable</td></tr><tr><td>Power factor</td><td>&gt; 0.99 with active PFC</td></tr><tr><td>Efficiency</td><td>&gt; 97% target</td></tr>
+</tbody></table></div>
+<div class="rv"><h3>800 VDC distribution system</h3><table><tbody>
+<tr><td>DC bus voltage</td><td>800 VDC</td></tr><tr><td>1 MW bus current</td><td>1,250 A</td></tr><tr><td>Rectifier input</td><td>480 VAC 3-phase</td></tr><tr><td>Rectifier rating</td><td>4–50 kW per unit</td></tr><tr><td>UPS integration</td><td>250 kVA – 1 MVA clusters</td></tr><tr><td>Rack distribution</td><td>48 VDC point of load</td></tr><tr><td>Scalable to</td><td>Multi-MW per zone</td></tr><tr><td>Conductor</td><td>Busbar / cable hybrid</td></tr><tr><td>Fault isolation</td><td>Per module, &lt; 1 ms</td></tr><tr><td>Battery integration</td><td>Native, bidirectional</td></tr>
+</tbody></table></div>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2 class="rv">Development roadmap.</h2>
+<div class="phases">
+<div class="rv"><small>Phase 1</small><b>Prototype validation</b><ul><li>4 kVA SST module build</li><li>MV isolation testing</li><li>Sine-wave output validation</li><li>Overload characterization</li></ul></div>
+<div class="rv"><small>Phase 2</small><b>Pilot deployment</b><ul><li>10-module parallel test</li><li>480 VAC bus validation</li><li>Rectifier integration</li><li>UPS coupling tests</li></ul></div>
+<div class="rv"><small>Phase 3</small><b>Scale demonstration</b><ul><li>349-module 1.4 MVA system</li><li>800 VDC distribution</li><li>Redundancy validation</li><li>Customer pilots</li></ul></div>
+<div class="rv"><small>Phase 4</small><b>Commercial launch</b><ul><li>Full product line release</li><li>Hyperscale partnerships</li><li>Military certifications</li><li>Global deployment</li></ul></div>
+</div>
+</div></section>
+
+<section class="band dark"><div class="wrap">
+<h2 class="rv">Partner with us.</h2>
+<p class="sub rv" style="margin-left:0">The future of AI data center power is distributed, intelligent and resilient.</p>
+<div class="partner">
+<a class="rv" href="#contact"><h3>Pilot program</h3><p>Deploy EM-Phase modules in your facility as an early pilot site.</p></a>
+<a class="rv" href="#contact"><h3>Technical partnership</h3><p>Co-develop and integrate with your rectifiers, UPS and racks.</p></a>
+<a class="rv" href="#contact"><h3>Investment inquiry</h3><p>Talk to us about investing in B’agwat Electric.</p></a>
+</div>
 </div></section>
 </div>
+
 
 <div class="view" id="v-solar" hidden>
 <style>
@@ -703,7 +819,7 @@ th{font-size:14px;color:var(--mute);font-weight:600}td:first-child{font-weight:6
 <section class="ch"><div class="wrap">
 <div class="eyebrow" style="text-align:left">Company</div>
 <h1 style="margin-top:10px">We're rebuilding the transformer.</h1>
-<p class="sub" style="margin-left:0">B’agwat Electric designs solid-state transformers and power conversion systems that make electricity programmable: any voltage, any direction, under full control.</p>
+<p class="sub" style="margin-left:0">Headquartered in Maryland, USA, B’agwat Electric designs modular solid-state transformers and power conversion systems that make electricity programmable: any voltage, any direction, under full control.</p>
 </div></section>
 
 <section class="band"><div class="wrap">
@@ -718,8 +834,9 @@ th{font-size:14px;color:var(--mute);font-weight:600}td:first-child{font-weight:6
 
 <section class="band grey"><div class="wrap">
 <h2 class="rv">What we do.</h2>
+<p class="sub rv" style="margin-left:0">We replace legacy transformer and UPS systems with distributed, intelligent solid-state architecture for hyperscale, military, industrial and renewable applications.</p>
 <div class="cgrid" style="margin-top:40px">
-<div class="rv" style="background:#fff"><h3>Products</h3><p>The SST-4Q series of four-quadrant solid-state transformers, 5 to 10 kVA, with larger systems in development.</p></div>
+<div class="rv" style="background:#fff"><h3>Products</h3><p>The SST-4Q series of four-quadrant solid-state transformers, and the EM-Phase SST module for distributed AI data-center power.</p></div>
 <div class="rv" style="background:#fff"><h3>Technology</h3><p>Our proprietary high-frequency soft-switching converter, patent pending, is the core of every product we build.</p></div>
 <div class="rv" style="background:#fff"><h3>Engineering support</h3><p>Help sizing single units or parallel and series systems, and adapting our platform to specific applications.</p></div>
 </div>
@@ -774,7 +891,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 <footer>
 <div class="fcols">
 <div><b>B’agwat Electric</b><p>Four-quadrant solid-state transformers.</p></div>
-<div><b>Products</b><a href="#product">SST-4Q</a><a href="#product">Specifications</a></div>
+<div><b>Products</b><a href="#product">SST-4Q</a><a href="#data-centers">EM-Phase SST module</a><a href="#product">Specifications</a></div>
 <div><b>Solutions</b><a href="#solar">Solar + storage</a><a href="#data-centers">Data centers</a><a href="#future">The future of power</a></div>
 <div><b>Company</b><a href="#company">About</a><a href="#company">Careers</a><a href="#contact">Contact</a></div>
 </div>
